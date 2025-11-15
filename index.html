@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <div class="todo-card">
+        <h1 class="app-title">To Do List</h1>
+
+        <!-- FORM -->
+        <form id="todo-form">
+          <div class="top-row">
+            <div class="input-pill">
+              <input
+                type="text"
+                id="task-input"
+                placeholder="Add to do..."
+                autocomplete="off"
+              />
+            </div>
+            <div class="input-pill date-pill">
+              <input type="date" id="date-input" />
+            </div>
+            <button type="submit" class="btn btn-add">+</button>
+          </div>
+          <p id="form-error" class="form-error"></p>
+        </form>
+
+        <!-- TOOLBAR -->
+        <div class="toolbar">
+          <div class="filter-pill">
+            <span class="filter-label">Filter</span>
+            <select id="status-filter">
+              <option value="all">All</option>
+              <option value="pending">Latest</option>
+              <option value="completed">Longest</option>
+            </select>
+          </div>
+          <button id="delete-all" class="btn btn-delete-all">Delete all</button>
+        </div>
+
+        <!-- TABLE -->
+        <div class="table">
+          <div class="table-header">
+            <div class="col col-task">Task</div>
+            <div class="col col-task">Due Date</div>
+          </div>
+          <div id="task-list" class="table-body">
+            <div class="empty-state">No Task Found...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
